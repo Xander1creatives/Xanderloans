@@ -1,0 +1,32 @@
+<!-- payments.html -->
+<div class="card">
+  <h2>Payments</h2>
+  <button id="showAddPaymentForm">Record Payment</button>
+  <div id="addPaymentForm" style="display:none;">
+    <h3>New Payment</h3>
+    <form id="paymentForm">
+      <label>Loan</label>
+      <select id="loanId" required>
+        <option value="">Select loan</option>
+      </select>
+      <input type="number" id="amountPaid" placeholder="Amount" step="0.01" required>
+      <label>Payment Date</label>
+      <input type="date" id="paymentDate" required>
+      <button type="submit">Save</button>
+      <button type="button" id="cancelPaymentAdd">Cancel</button>
+    </form>
+  </div>
+  <table id="paymentsTable">
+    <thead>
+      <tr>
+        <th>Customer</th>
+        <th>Loan Amount</th>
+        <th>Payment Amount</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<script type="module" src="payments.js"></script>

@@ -1,0 +1,38 @@
+<!-- loans.html -->
+<div class="card">
+  <h2>Loans</h2>
+  <button id="showAddLoanForm">Add New Loan</button>
+  <div id="addLoanForm" style="display:none;">
+    <h3>New Loan</h3>
+    <form id="loanForm">
+      <label>Customer</label>
+      <select id="customerId" required>
+        <option value="">Select customer</option>
+      </select>
+      <input type="number" id="loanAmount" placeholder="Loan Amount" step="0.01" required>
+      <input type="number" id="interestRate" placeholder="Interest Rate (%)" step="0.01" required>
+      <input type="number" id="termMonths" placeholder="Term (months)" required>
+      <label>Start Date</label>
+      <input type="date" id="startDate" required>
+      <button type="submit">Save</button>
+      <button type="button" id="cancelLoanAdd">Cancel</button>
+    </form>
+  </div>
+  <table id="loansTable">
+    <thead>
+      <tr>
+        <th>Customer</th>
+        <th>Amount</th>
+        <th>Interest</th>
+        <th>Start Date</th>
+        <th>Status</th>
+        <th>Paid</th>
+        <th>Balance</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<script type="module" src="loans.js"></script>
